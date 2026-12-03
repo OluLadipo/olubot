@@ -7,6 +7,8 @@ Technology has a logic. Humans have interpretations.
 
 An interactive cyberpsychology prototype by Olu Ladipo. A talking, animated version of me glitches on purpose. You say what you think happened, see how it was staged, then decide whether it still feels like it meant something.
 
+**[Play it live](https://oluladipo.github.io/olubot/)** (turn your sound on)
+
 **Question:** does knowing how a glitch works change how it feels?
 
 ## What's inside
